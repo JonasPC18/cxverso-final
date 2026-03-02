@@ -1,0 +1,15 @@
+<aside class="app-sidebar" [class.collapsed]="collapsed" [class.open]="open">
+  <div class="logo">MiniBanco</div>
+  <nav class="menu">
+    <button
+      class="menu-item"
+      *ngFor="let item of items"
+      [ngClass]="{ active: item.id === active }"
+      (click)="select.emit(item.id)"
+      type="button"
+    >
+      <mat-icon>{{ item.icon }}</mat-icon>
+      <span>{{ item.label }}</span>
+    </button>
+  </nav>
+</aside>

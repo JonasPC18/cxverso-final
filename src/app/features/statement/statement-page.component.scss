@@ -1,0 +1,37 @@
+.statement {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.statement-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.statement-header h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filters button {
+  border: 1px solid #e6e7ea;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background: #e9eef5;
+  color: #1f2937;
+}

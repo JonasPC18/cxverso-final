@@ -1,0 +1,24 @@
+<div class="table-wrapper" *ngIf="transactions.length > 0; else empty">
+  <table class="transactions-table">
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>Descricao</th>
+        <th class="text-end">Valor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of transactions">
+        <td>{{ item.date | date:'dd/MM/yyyy' }}</td>
+        <td>{{ item.description }}</td>
+        <td [ngClass]="['text-end', item.amount | transactionClass]">
+          {{ item.amount | currency:'BRL':'symbol':'1.2-2' }}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<ng-template #empty>
+  <div class="empty-state">Nenhuma transacao registrada.</div>
+</ng-template>

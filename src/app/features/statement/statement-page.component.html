@@ -1,0 +1,32 @@
+@if (vm$ | async; as vm) {
+<section class="statement">
+  <div class="statement-header">
+    <h2>Extrato</h2>
+    <div class="filters">
+      <button
+        type="button"
+        [ngClass]="{ active: vm.filter === 'all' }"
+        (click)="setFilter('all')"
+      >
+        Todas
+      </button>
+      <button
+        type="button"
+        [ngClass]="{ active: vm.filter === 'credit' }"
+        (click)="setFilter('credit')"
+      >
+        Entradas
+      </button>
+      <button
+        type="button"
+        [ngClass]="{ active: vm.filter === 'debit' }"
+        (click)="setFilter('debit')"
+      >
+        Saidas
+      </button>
+    </div>
+  </div>
+
+  <app-transactions-table [transactions]="vm.transactions"></app-transactions-table>
+</section>
+}

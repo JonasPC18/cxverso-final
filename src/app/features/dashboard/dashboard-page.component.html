@@ -1,0 +1,16 @@
+@if (vm$ | async; as vm) {
+<section class="dashboard">
+  <div class="cards">
+    <app-summary-card title="Saldo em Conta" [value]="vm.balance" tone="neutral" />
+    <app-summary-card title="Receitas (mes)" [value]="vm.receipts" tone="positive" />
+    <app-summary-card title="Despesas (mes)" [value]="vm.expenses" tone="negative" />
+  </div>
+
+  <div class="table-header">
+    <h2>Ultimas Transacoes</h2>
+    <button class="link-button" type="button" (click)="viewAll.emit()">Ver Tudo</button>
+  </div>
+
+  <app-transactions-table [transactions]="vm.latest"></app-transactions-table>
+</section>
+}

@@ -1,0 +1,23 @@
+<header class="app-header">
+  <button
+    mat-icon-button
+    class="hamburger"
+    *ngIf="showHamburger"
+    (click)="toggleSidebar.emit()"
+    aria-label="Abrir menu"
+  >
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <div class="header-spacer"></div>
+
+  <div class="header-actions">
+    <span class="greeting">Ola, {{ userName }}!</span>
+    <button mat-icon-button aria-label="Notificacoes">
+      <mat-icon>notifications</mat-icon>
+    </button>
+    <button mat-icon-button aria-label="Configuracoes">
+      <mat-icon>settings</mat-icon>
+    </button>
+  </div>
+</header>

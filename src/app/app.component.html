@@ -1,0 +1,38 @@
+<div class="app-shell" [class.mobile]="isMobile">
+  <app-sidebar
+    [active]="currentView"
+    [collapsed]="isMobile"
+    [open]="sidebarOpen"
+    (select)="selectView($event)"
+  ></app-sidebar>
+
+  <div class="content-area">
+    <app-header
+      [userName]="(userName$ | async) ?? 'Cliente'"
+      [showHamburger]="isMobile"
+      (toggleSidebar)="toggleSidebar()"
+    ></app-header>
+
+    <main class="page-content">
+      @switch (currentView) {
+        @case ('dashboard') {
+          <app-dashboard-page (viewAll)="selectView('statement')"></app-dashboard-page>
+        }
+        @case ('statement') {
+          <app-statement-page></app-statement-page>
+        }
+        @case ('transfer') {
+          <app-transfer-page></app-transfer-page>
+        }
+        @case ('credit') {
+          <app-credit-page></app-credit-page>
+        }
+        @default {
+          <app-dashboard-page></app-dashboard-page>
+        }
+      }
+    </main>
+  </div>
+
+  <div class="backdrop" *ngIf="isMobile && sidebarOpen" (click)="toggleSidebar()"></div>
+</div>

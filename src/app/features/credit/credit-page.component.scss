@@ -1,0 +1,60 @@
+.credit {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(220px, 320px);
+  gap: 20px;
+}
+
+.credit-form,
+.credit-summary {
+  background: #ffffff;
+  border: 1px solid #e6e7ea;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 6px 16px rgba(19, 24, 31, 0.06);
+}
+
+.credit-form h2 {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.credit-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.credit-summary h3 {
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #475569;
+}
+
+.summary-item strong {
+  color: #1f2937;
+}
+
+.full {
+  width: 100%;
+}
+
+.success {
+  color: #1b8f5a;
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .credit {
+    grid-template-columns: 1fr;
+  }
+}

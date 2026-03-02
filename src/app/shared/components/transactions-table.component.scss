@@ -1,0 +1,46 @@
+.table-wrapper {
+  background: #ffffff;
+  border: 1px solid #e6e7ea;
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 16px rgba(19, 24, 31, 0.06);
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.transactions-table th {
+  text-align: left;
+  font-weight: 600;
+  color: #475569;
+  padding-bottom: 12px;
+}
+
+.transactions-table td {
+  padding: 12px 0;
+  border-top: 1px solid #f1f3f5;
+  color: #334155;
+}
+
+.text-end {
+  text-align: right;
+}
+
+.is-credit {
+  color: #1b8f5a;
+  font-weight: 600;
+}
+
+.is-debit {
+  color: #d14343;
+  font-weight: 600;
+}
+
+.empty-state {
+  padding: 24px;
+  text-align: center;
+  color: #94a3b8;
+}

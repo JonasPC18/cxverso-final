@@ -1,0 +1,31 @@
+.summary-card {
+  background: #ffffff;
+  border: 1px solid #e6e7ea;
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 16px rgba(19, 24, 31, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-title {
+  font-size: 0.85rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.summary-value {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.summary-card.positive .summary-value {
+  color: #1b8f5a;
+}
+
+.summary-card.negative .summary-value {
+  color: #d14343;
+}
